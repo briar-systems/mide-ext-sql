@@ -1,6 +1,6 @@
 id      = "sql"
 name    = "SQL"
-version = "0.1.0"
+version = "0.2.0"
 about   = "SQL: coloring and format"
 mide    = "0.3.0"
 api     = 1
